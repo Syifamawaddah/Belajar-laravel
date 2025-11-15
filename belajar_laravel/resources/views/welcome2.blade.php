@@ -13,6 +13,9 @@
                 <div class="card">
                     <div class="card-header">
                         <h1 class="card-title">Selamat Datang di Laravel!</h1>
+                        <p>Laravel adalah framework PHP yang elegan dan mudah digunakan.</p>
+                        <p>Mulailah membangun aplikasi web Anda dengan Laravel.</p>
+                        <p>Semoga sukses!</p>
                     </div>
                     <div class="card-body">
                         <p class="lead">Ini adalah halaman welcome kedua yang dibuat dengan HTML sederhana.</p>

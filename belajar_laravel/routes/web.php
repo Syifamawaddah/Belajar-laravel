@@ -14,7 +14,10 @@ Route::get('/contact', [PageController::class, 'contact'])->nama('contact');
 Route::get ('hello', function () {
     return 'Hello, World!';
 });
+
+
 Route::get('/belajar', function () {
     echo '<h1>Selamat Datang </h1>';
     echo '<p>Ini adalah halaman belajar Laravel.</p>';
 });
+
